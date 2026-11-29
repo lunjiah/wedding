@@ -1,0 +1,376 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yucheng &amp; Lunjia · April 3, 2027</title>
+  <meta name="description" content="Yucheng & Lunjia · 朱钰澄 & 胡伦嘉 · April 3, 2027 · Grand Island Mansion · RSVP">
+  <meta name="robots" content="noindex,nofollow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- Loaded without blocking the page: where Google Fonts is unreachable (e.g. mainland China)
+       the page still appears at once in the fallback fonts. -->
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Parisienne&family=Noto+Serif+SC:wght@300;400;500&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Reusable lace ornaments -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="flourish" viewBox="0 0 240 24">
+        <path d="M0 12 H92" stroke="currentColor" stroke-width=".6" fill="none"/>
+        <path d="M148 12 H240" stroke="currentColor" stroke-width=".6" fill="none"/>
+        <path d="M92 12 C100 4 108 4 112 10 C114 13 110 16 107 14 M148 12 C140 4 132 4 128 10 C126 13 130 16 133 14 M92 12 C100 20 108 20 112 14 M148 12 C140 20 132 20 128 14" stroke="currentColor" stroke-width=".7" fill="none"/>
+        <circle cx="120" cy="12" r="5.2" stroke="currentColor" stroke-width=".7" fill="none"/>
+        <path d="M120 8.6 C123 9.4 123.4 13.6 120 14.6 C117.2 15 116.4 11.4 118.6 10.4 C120.4 9.8 121.4 12.4 119.8 12.8" stroke="currentColor" stroke-width=".6" fill="none"/>
+        <circle cx="84" cy="12" r="1" fill="currentColor"/>
+        <circle cx="156" cy="12" r="1" fill="currentColor"/>
+      </symbol>
+      <symbol id="corner" viewBox="0 0 80 80">
+        <path d="M2 78 V30 C2 14 14 2 30 2 H78" stroke="currentColor" stroke-width=".7" fill="none"/>
+        <path d="M8 78 V34 C8 20 20 8 34 8 H78" stroke="currentColor" stroke-width=".4" fill="none"/>
+        <path d="M14 30 C14 20 20 14 30 14 C24 18 20 22 18 30 Z" stroke="currentColor" stroke-width=".5" fill="none"/>
+        <circle cx="22" cy="22" r="2.2" stroke="currentColor" stroke-width=".5" fill="none"/>
+        <circle cx="40" cy="8" r=".9" fill="currentColor"/><circle cx="50" cy="8" r=".9" fill="currentColor"/><circle cx="60" cy="8" r=".9" fill="currentColor"/>
+        <circle cx="8" cy="40" r=".9" fill="currentColor"/><circle cx="8" cy="50" r=".9" fill="currentColor"/><circle cx="8" cy="60" r=".9" fill="currentColor"/>
+      </symbol>
+    </defs>
+  </svg>
+
+  <!-- Navigation -->
+  <header class="nav" id="nav">
+    <a class="nav-mono" href="#top" aria-label="Yucheng &amp; Lunjia — top of page"></a>
+    <button class="nav-toggle" aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
+    <nav class="nav-links">
+      <a href="#schedule">Schedule <i>流程</i></a>
+      <a href="#venue">Venue &amp; Travel <i>场地</i></a>
+      <a href="#faq">FAQ <i>问答</i></a>
+      <a href="#registry">Registry <i>礼物</i></a>
+      <a href="#rsvp" class="nav-rsvp">RSVP <i>回复</i></a>
+    </nav>
+  </header>
+
+  <!-- Cover -->
+  <section class="cover" id="top">
+    <div class="cover-text">
+      <svg class="corner tl"><use href="#corner"/></svg>
+      <svg class="corner tr"><use href="#corner"/></svg>
+      <svg class="corner bl"><use href="#corner"/></svg>
+      <svg class="corner br"><use href="#corner"/></svg>
+
+      <p class="eyebrow">Together with their families</p>
+      <h1 class="names">
+        <span>Yucheng</span>
+        <em>&amp;</em>
+        <span>Lunjia</span>
+      </h1>
+      <p class="zh-names">朱钰澄 <span>&amp;</span> 胡伦嘉</p>
+      <svg class="flourish"><use href="#flourish"/></svg>
+      <p class="date">Saturday · <span data-fill="date-en">April 3, 2027</span></p>
+      <p class="zh small"><span data-fill="date-zh">二〇二七年四月三日</span> · 星期六</p>
+      <p class="place">Grand Island Mansion</p>
+      <p class="place-addr">13415 Grand Island Road · Walnut Grove, CA 95690</p>
+      <a href="#rsvp" class="reply-by">
+        <span class="reply-by-label">Please reply by</span>
+        <strong data-fill="deadline-en">December 31, 2026</strong>
+        <span class="zh">请于 <b data-fill="deadline-zh">2026 年 12 月 31 日</b> 前回复我们</span>
+      </a>
+      <a href="#rsvp" class="btn btn-light">RSVP Now <span>立即回复</span></a>
+      <p class="countdown" id="countdown" aria-live="polite"></p>
+    </div>
+    <div class="cover-photo">
+      <img src="images/cover.jpg" alt="Yucheng and Lunjia">
+    </div>
+  </section>
+
+  <!-- Welcome -->
+  <section class="satin section welcome">
+    <svg class="flourish gold"><use href="#flourish"/></svg>
+    <p class="lead">
+      We joyfully invite you to celebrate our wedding among white roses,
+      candlelight, and the people we love most.
+    </p>
+    <p class="zh lead-zh">诚挚邀请您在白玫瑰与烛光之间，见证我们的婚礼，与我们共度这一特别的日子。</p>
+    <p class="script sign">Yucheng &amp; Lunjia</p>
+    <p class="zh sign-zh">钰澄 &amp; 伦嘉 敬邀</p>
+  </section>
+
+  <!-- Schedule -->
+  <section class="satin-alt section" id="schedule">
+    <h2 class="title">The Day<small>当天流程</small></h2>
+    <svg class="flourish gold"><use href="#flourish"/></svg>
+    <ol class="timeline">
+      <li>
+        <time>4:30 PM</time>
+        <div>
+          <h3>Mansion Check-in</h3><p class="zh">住店宾客入住</p>
+          <p>For guests staying overnight at the Mansion.</p>
+          <span class="tag">Overnight guests · 住店宾客</span>
+        </div>
+      </li>
+      <li>
+        <time>5:00 PM</time>
+        <div>
+          <h3>Guest Arrival &amp; Welcome Games</h3><p class="zh">宾客入场 · 暖场游戏</p>
+          <p>All guests arrive — join us for a few games before the ceremony.</p>
+        </div>
+      </li>
+      <li>
+        <time>5:30 PM</time>
+        <div><h3>Ceremony</h3><p class="zh">婚礼仪式</p><p>We say “I do” among white roses.</p></div>
+      </li>
+      <li>
+        <time>6:00 PM</time>
+        <div><h3>Cocktail Hour</h3><p class="zh">鸡尾酒会</p><p>Drinks and hors d’oeuvres as the sun sets over the river.</p></div>
+      </li>
+      <li>
+        <time>7:00 PM</time>
+        <div><h3>Dinner</h3><p class="zh">晚宴</p><p>A plated dinner in the Mansion.</p></div>
+      </li>
+      <li>
+        <time>8:30 PM</time>
+        <div>
+          <h3>After Party</h3><p class="zh">切蛋糕 · 第一支舞 · 派对</p>
+          <p>Cake cutting, our first dance, and then everyone to the dance floor.</p>
+        </div>
+      </li>
+      <li>
+        <time>10:30 PM</time>
+        <div>
+          <h3>Late-Night Games</h3><p class="zh">深夜游戏</p>
+          <p>Board games and video games around the Mansion for our overnight guests.</p>
+          <span class="tag">Overnight guests · 住店宾客</span>
+        </div>
+      </li>
+    </ol>
+    <p class="timeline-note">
+      The wedding celebration runs from 5:30 to 10:30 PM. If you have plans later in the evening,
+      please feel free to head out whenever you need — we completely understand.
+      <span class="zh">婚礼时间为下午 5:30 至晚上 10:30，可随时提前离开。</span>
+    </p>
+  </section>
+
+  <!-- Venue -->
+  <section class="satin section" id="venue">
+    <h2 class="title">Venue &amp; Travel<small>场地与交通</small></h2>
+    <svg class="flourish gold"><use href="#flourish"/></svg>
+    <div class="cards">
+      <article class="card">
+        <h3>Grand Island Mansion</h3>
+        <p class="zh">婚礼与晚宴场地</p>
+        <p>13415 Grand Island Road<br>Walnut Grove, CA 95690</p>
+        <p class="muted">About 45 minutes from Sacramento and 1.5 hours from San Francisco. Parking details coming soon.</p>
+        <p class="muted zh">距萨克拉门托约 45 分钟车程，距旧金山约 1.5 小时。停车信息随后更新。</p>
+        <a class="btn btn-outline" href="https://maps.google.com/?q=Grand+Island+Mansion+Walnut+Grove+CA" target="_blank" rel="noopener">Open Map <span>查看地图</span></a>
+      </article>
+      <article class="card card-feature">
+        <h3>Stay at the Mansion</h3>
+        <p class="zh">入住 Mansion</p>
+        <p>For guests traveling from afar, we are delighted to host you overnight at Grand Island Mansion on the night of the wedding — the room is our treat.</p>
+        <p class="muted"><strong>Rooms are limited</strong> — please RSVP early and let us know in the form if you would like to stay. Check-in from 4:30 PM.</p>
+        <p class="muted zh">我们为远道而来的宾客准备了婚礼当晚在 Mansion 的住宿，费用由我们承担。房间有限，请尽早回复，并在回复表中注明住宿需求。下午 4:30 起可入住。</p>
+        <a class="btn btn-outline" href="#rsvp">Request a Room <span>申请住宿</span></a>
+      </article>
+      <article class="card">
+        <h3>Getting There</h3>
+        <p class="zh">交通</p>
+        <p>Nearest airports:<br>SMF · Sacramento (≈ 40 min)<br>SFO / OAK (≈ 1.5 hr)</p>
+        <p class="muted">Flying into SFO? Let us know in your RSVP if you would like a round-trip ride to the Mansion — the ride is on us.</p>
+        <p class="muted zh">如需旧金山机场 (SFO) 往返接送，请在回复表中告诉我们，费用由我们承担。</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="satin-alt section" id="faq">
+    <h2 class="title">Details<small>常见问题</small></h2>
+    <svg class="flourish gold"><use href="#flourish"/></svg>
+    <div class="faq">
+      <details open>
+        <summary>Can I stay overnight? <span class="zh">可以住在场地吗？</span></summary>
+        <p>Yes — we have a limited number of rooms at the Mansion on the wedding night for guests traveling from afar. The room is our treat. Please RSVP early and select “Yes” for lodging in the form. Check-in begins at 4:30 PM.</p>
+        <p class="zh">可以。我们为远道而来的宾客准备了少量 Mansion 客房，费用由我们承担。请尽早回复，并在回复表中选择需要住宿。下午 4:30 起可入住。</p>
+      </details>
+      <details>
+        <summary>May I leave early? <span class="zh">可以提前离开吗？</span></summary>
+        <p>Of course. The celebration runs from 5:30 to 10:30 PM; if you have plans later in the evening, please feel free to leave whenever you need.</p>
+        <p class="zh">当然可以。婚礼从下午 5:30 进行到晚上 10:30，如果您晚上另有安排，可以随时离开。</p>
+      </details>
+      <details>
+        <summary>What’s for dinner? <span class="zh">晚宴吃什么？</span></summary>
+        <p>We will be serving a plated dinner with a choice of prime rib, salmon, or vegetarian Napoleon. Please choose an entrée for each guest in your RSVP and let us know about any dietary restrictions or allergies.</p>
+        <p class="zh">晚宴为分餐形式，主菜可选烤牛肋排、三文鱼或素食拿破仑。请在回复表中为每位宾客选择主菜，并注明饮食忌口或过敏。</p>
+      </details>
+      <details>
+        <summary>What should I wear? <span class="zh">着装要求？</span></summary>
+        <p>Dark tones are encouraged, and we kindly ask guests to leave white to the bride. Evenings by the river get chilly, so please dress warmly and bring a wrap or jacket.</p>
+        <p class="zh">建议穿深色服装，并请避免白色。河边晚上偏凉，请注意保暖，带上披肩或外套。</p>
+      </details>
+      <details>
+        <summary>What will the weather be like? <span class="zh">当天天气如何？</span></summary>
+        <p>Early April in the Delta is mild during the day but cool after sunset. We recommend bringing a wrap or light jacket for the evening.</p>
+        <p class="zh">四月初的三角洲白天温和，日落后偏凉，建议携带披肩或薄外套。</p>
+      </details>
+      <details>
+        <summary>Is the ceremony indoors or outdoors? <span class="zh">仪式在室内还是室外？</span></summary>
+        <p>The ceremony is outdoors on the lawn; dinner and dancing are indoors. Block heels are recommended on grass.</p>
+        <p class="zh">仪式在户外草坪进行，晚宴与舞会在室内。草地上建议穿粗跟鞋。</p>
+      </details>
+      <details>
+        <summary>Can I bring a plus-one? <span class="zh">可以带同伴吗？</span></summary>
+        <p>We have reserved seats according to the names on your invitation. Please reach out to us with any questions.</p>
+        <p class="zh">座位按照请柬上的姓名预留，如有疑问请直接联系我们。</p>
+      </details>
+      <details>
+        <summary>Are children welcome? <span class="zh">可以带小朋友吗？</span></summary>
+        <p>Children named on the invitation are warmly welcome.</p>
+        <p class="zh">欢迎请柬上列名的小朋友一同出席。</p>
+      </details>
+      <details>
+        <summary>Where do I park? <span class="zh">在哪里停车？</span></summary>
+        <p>Parking details are coming soon — please check back.</p>
+        <p class="zh">停车信息随后更新。</p>
+      </details>
+      <details>
+        <summary>Who can I contact on the wedding day? <span class="zh">婚礼当天联系谁？</span></summary>
+        <p>Two wedding coordinators and the Mansion’s coordinator will be on site to help. We will share their phone numbers closer to the date.</p>
+        <p class="zh">婚礼当天会有两位婚礼统筹和 Mansion 的统筹在场，他们的电话稍后会分享给大家。</p>
+      </details>
+      <details>
+        <summary>When is the RSVP deadline? <span class="zh">回复截止日期？</span></summary>
+        <p>Please respond by <strong data-fill="deadline-en">December 31, 2026</strong>. If you would like to stay at the Mansion, the earlier the better — rooms are limited.</p>
+        <p class="zh">请于 <span data-fill="deadline-zh">2026 年 12 月 31 日</span> 前回复。如需住宿请尽早回复，房间有限。</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- Registry (cash gifts only) -->
+  <section class="satin section" id="registry">
+    <h2 class="title">Registry<small>礼物</small></h2>
+    <svg class="flourish gold"><use href="#flourish"/></svg>
+    <p class="registry-lead">
+      Your presence at our wedding is the greatest gift of all. Should you wish to give a gift,
+      please do whatever feels right to you: bring a red envelope or a card, bring a gift to the wedding,
+      or send one through this page.
+    </p>
+    <p class="zh registry-lead-zh">您的到来就是最好的礼物。如果想送上一份心意，方式随您选择：带现金红包，带礼物到现场，或者通过本页面送出。</p>
+    <p class="registry-step">To give through this page, choose a fund and an amount <span class="zh">通过网站送礼：选择一个基金和金额</span></p>
+    <div class="cards funds" id="funds"></div>
+    <div class="gift-how" id="gift-how">
+      <h3>How to send your gift <span class="zh">如何送出</span></h3>
+      <p class="gift-choice" id="gift-choice" role="status" hidden></p>
+      <ul class="pay-list" id="pay-list"></ul>
+      <p class="muted gift-note">Red envelopes and gifts are just as welcome at the wedding.<br><span class="zh">也欢迎在婚礼当天带红包或礼物到现场。</span></p>
+    </div>
+  </section>
+
+  <!-- RSVP -->
+  <section class="rsvp-wrap section" id="rsvp">
+    <div class="rsvp-card">
+      <svg class="corner tl"><use href="#corner"/></svg>
+      <svg class="corner tr"><use href="#corner"/></svg>
+      <svg class="corner bl"><use href="#corner"/></svg>
+      <svg class="corner br"><use href="#corner"/></svg>
+
+      <h2 class="title">Kindly Reply<small>RSVP · 敬请回复</small></h2>
+      <svg class="flourish gold"><use href="#flourish"/></svg>
+      <p class="muted center">Kindly respond by <strong data-fill="deadline-en">December 31, 2026</strong><br><span class="zh">请于 <span data-fill="deadline-zh">2026 年 12 月 31 日</span> 前回复</span></p>
+      <p class="notice">Overnight rooms at the Mansion are limited — please reply early if you would like to stay.<br><span class="zh">Mansion 住宿名额有限，如需住宿请尽早回复。</span></p>
+
+      <div class="rsvp-status" role="status" hidden></div>
+
+      <form id="rsvp-form" novalidate>
+        <div class="field">
+          <label for="name">Full name <span class="zh">姓名</span></label>
+          <input id="name" name="name" type="text" autocomplete="name" required>
+        </div>
+        <div class="field">
+          <label for="email">Email <span class="zh">邮箱</span></label>
+          <input id="email" name="email" type="email" autocomplete="email" required>
+        </div>
+
+        <fieldset class="field choice">
+          <legend>Will you attend? <span class="zh">是否出席？</span></legend>
+          <label class="pill"><input type="radio" name="attending" value="yes" required><span>Joyfully accepts<br><i class="zh">欣然赴约</i></span></label>
+          <label class="pill"><input type="radio" name="attending" value="no"><span>Regretfully declines<br><i class="zh">遗憾缺席</i></span></label>
+        </fieldset>
+
+        <div class="if-attending" hidden>
+          <div class="field">
+            <label for="guests">Number of guests (including you) <span class="zh">出席人数（含本人）</span></label>
+            <select id="guests" name="guests"></select>
+            <p class="hint">Please count your partner and children, and give each person’s name below — we will use the names for name cards.<br><span class="zh">请把伴侣和孩子计入人数，并在下方提供每个人的名字，用于制作桌卡。</span></p>
+          </div>
+          <p class="hint dinner-hint">Dinner is plated — please choose an entrée for each guest.<br><span class="zh">晚宴为分餐，请为每位宾客选择主菜。</span></p>
+          <div class="guest-list" id="guest-list"></div>
+          <fieldset class="field choice">
+            <legend>Do you need a room at the Mansion on the wedding night? <span class="zh">是否需要婚礼当晚的住宿？</span></legend>
+            <label class="pill"><input type="radio" name="lodging" value="yes"><span>Yes, please<br><i class="zh">需要住宿</i></span></label>
+            <label class="pill"><input type="radio" name="lodging" value="no"><span>No, thank you<br><i class="zh">不需要</i></span></label>
+            <p class="hint">The room is our treat. Rooms are limited and offered first to guests traveling from afar; we will confirm with you directly.<br><span class="zh">住宿费用由我们承担。房间有限，优先安排远道而来的宾客，我们会单独与您确认。</span></p>
+          </fieldset>
+          <fieldset class="field choice">
+            <legend>Do you need a round-trip ride between SFO airport and the Mansion? <span class="zh">是否需要旧金山机场 (SFO) 到 Mansion 的来回接送？</span></legend>
+            <label class="pill"><input type="radio" name="shuttle" value="yes"><span>Yes, please<br><i class="zh">需要接送</i></span></label>
+            <label class="pill"><input type="radio" name="shuttle" value="no"><span>No, thank you<br><i class="zh">不需要</i></span></label>
+            <p class="hint">The ride is on us. We will follow up with pick-up details.<br><span class="zh">接送费用由我们承担，我们会另行与您确认接送安排。</span></p>
+          </fieldset>
+          <fieldset class="field choice">
+            <legend>Are any children coming with you? <span class="zh">是否有孩子同行？</span></legend>
+            <label class="pill"><input type="radio" name="children" value="yes"><span>Yes<br><i class="zh">有</i></span></label>
+            <label class="pill"><input type="radio" name="children" value="no"><span>No<br><i class="zh">没有</i></span></label>
+          </fieldset>
+          <div class="field if-children" hidden>
+            <label for="children_detail">How many children, and their ages? <span class="zh">孩子的人数和年龄</span></label>
+            <input id="children_detail" name="children_detail" type="text" maxlength="200" placeholder="e.g. 2 children, ages 3 and 6 · 如：2 个孩子，3 岁和 6 岁">
+            <p class="hint">Please also count them in the number of guests above and enter their names there.<br><span class="zh">请把孩子也计入上面的出席人数，并填写他们的名字。</span></p>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="message">Anything else we should know? (optional) <span class="zh">有什么需要我们知道的？（选填）</span></label>
+          <textarea id="message" name="message" rows="3" placeholder="Travel plans, accessibility needs, a note for us… · 行程安排、特殊需求，或想对我们说的话"></textarea>
+        </div>
+
+        <!-- honeypot -->
+        <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off">
+
+        <p class="form-error" role="alert" hidden></p>
+        <div class="offline-box" role="alert" hidden>
+          <p><strong>We couldn’t reach our RSVP server.</strong> This often happens in mainland China. Your answers are saved below — please copy them and send them to us on WeChat or by message, and we will record your reply for you.</p>
+          <p class="zh"><strong>无法连接回复服务器。</strong>在中国大陆经常出现这种情况。您的回答已整理在下方，请点“复制”后通过微信发给我们，我们会替您登记。</p>
+          <textarea id="offline-text" rows="9" readonly aria-label="Your RSVP answers"></textarea>
+          <button type="button" class="btn btn-outline btn-copy-answers">Copy my answers <span>复制我的回答</span></button>
+        </div>
+        <button type="submit" class="btn btn-gold">Send RSVP <span>提交回复</span></button>
+      </form>
+
+      <div class="thanks" hidden>
+        <p class="script big">Thank you</p>
+        <p class="zh">感谢您的回复</p>
+        <p class="muted thanks-msg"></p>
+        <div class="edit-box" hidden>
+          <p class="edit-label">Your personal link to view or change your RSVP<br><span class="zh">查看或修改回复的专属链接</span></p>
+          <div class="copy-row">
+            <input id="edit-link" type="text" readonly aria-label="Personal RSVP link">
+            <button type="button" class="btn-copy">Copy · 复制</button>
+          </div>
+          <p class="muted small email-note"></p>
+          <button type="button" class="btn btn-outline btn-change">Change my RSVP <span>修改回复</span></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p class="script">Yucheng &amp; Lunjia</p>
+    <p class="zh footer-zh">朱钰澄 &amp; 胡伦嘉</p>
+    <img class="footer-seal" src="images/monogram.svg" alt="Yucheng Zhu &amp; Lunjia Hu monogram" width="120" height="120" loading="lazy">
+    <svg class="flourish"><use href="#flourish"/></svg>
+    <p class="small"><span data-fill="date-en">April 3, 2027</span> · Grand Island Mansion</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
